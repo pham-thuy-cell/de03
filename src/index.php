@@ -22,7 +22,7 @@ catch(Exception $e)
 
 <body>
 	<div style="text-align:center; padding:10px; background:#f0f8ff;">
-    <h2>Sinh vien: Pham Thi Thuy - MSSV: DH52301941</h2>
+    <h2>Sinh vien: Pham Thi Thuy - MSSV: DH52301941 Ca 2</h2>
   </div>
 	<div id="container">
     	<?php
